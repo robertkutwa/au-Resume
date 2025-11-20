@@ -1,0 +1,84 @@
+:root{
+  --bg: #f7f7f9;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #0f172a;
+  --accent-2: #2563eb;
+  --max-width: 900px;
+  --gap: 24px;
+  --radius: 8px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--accent);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:40px 16px;
+}
+
+.resume{
+  max-width:var(--max-width);
+  margin:0 auto;
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(15,23,42,0.08);
+  overflow:hidden;
+}
+
+.resume-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:var(--gap);
+  padding:28px 32px;
+  border-bottom:1px solid rgba(15,23,42,0.06);
+}
+.name{font-size:28px;margin:0}
+.title{margin:4px 0 0;color:var(--muted)}
+.contact-block{font-size:14px;color:var(--muted);text-align:right}
+.contact-block a{color:var(--accent-2);text-decoration:none}
+
+.resume-main{padding:24px 32px}
+.profile{margin-bottom:18px}
+.profile h2{margin:0 0 8px;font-size:16px}
+.profile p{margin:0;color:var(--muted);line-height:1.5}
+
+.columns{display:flex;gap:32px}
+.left{flex:2}
+.right{flex:1;min-width:220px}
+
+h2{font-size:15px;margin:0 0 10px}
+.experience .job{margin-bottom:14px}
+.experience h3{font-size:15px;margin:0 0 6px}
+.meta{font-weight:600;color:var(--muted);font-size:13px;margin-left:8px}
+ul{margin:6px 0 0 18px}
+li{color:var(--muted);line-height:1.45}
+
+.skills .skill-list{list-style:none;padding:0;margin:0}
+.skills li{background:linear-gradient(90deg,#eef2ff00,#eef2ff00);padding:6px 0;color:var(--muted)}
+
+.projects p,.extras p{margin:6px 0;color:var(--muted)}
+
+.resume-footer{padding:14px 32px;border-top:1px solid rgba(15,23,42,0.04);font-size:13px;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:800px){
+  .columns{flex-direction:column}
+  .contact-block{text-align:left;margin-top:10px}
+}
+
+/* Print-friendly */
+@media print{
+  body{background:#fff;padding:0}
+  .resume{box-shadow:none;border-radius:0}
+  a:after{content:""}
+}
+
+/* Utility */
+.muted{color:var(--muted)}
+.accent{color:var(--accent-2)}
