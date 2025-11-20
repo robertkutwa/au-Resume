@@ -10,19 +10,42 @@
     <div class="resume">
         <header class="resume-header">
             <div class="name-block">
-                <h1 class="name">Washingtone Robert Onyango Kutwa</h1>
-                <p class="title">Public Health Officer • Product Designer • Frontend Engineer</p>
+                <img src="images/avatar.svg" alt="Your photo" class="avatar">
+                <div class="name-wrap">
+                    <h1 class="name">Washingtone Robert Onyango Kutwa</h1>
+                    <p class="title">Public Health Officer • Product Designer • Frontend Engineer</p>
+                </div>
             </div>
             <div class="contact-block">
-                <p>robertkutwa0@gmail.com • (+61)412135024</p>
+                <p><span id="email">robertkutwa0@gmail.com</span> • <span id="phone">(+61)412135024</span></p>
                 <p><a href="#">github.com/robertkutwa</a> • <a href="#">linkedin.com/in/yourhandle</a></p>
+                <div class="header-actions">
+                    <button id="themeToggle" class="btn" type="button" aria-pressed="false" title="Toggle dark mode">
+                        <!-- moon (default visible) -->
+                        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                        <!-- sun (hidden when in light mode) -->
+                        <svg class="icon icon-sun icon--hidden" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.76 4.84l-1.8-1.79L3.17 4.84l1.79 1.8 1.8-1.8zM1 13h3v-2H1v2zm10 9h2v-3h-2v3zM6.76 19.16l-1.79 1.79 1.79 1.79 1.8-1.79-1.8-1.79zM23 11v2h-3v-2h3zM12 5a7 7 0 100 14 7 7 0 000-14zM19.24 4.84l1.79-1.79L19.24 1.26l-1.79 1.79 1.79 1.79zM4.22 17.66l-1.79 1.79 1.79 1.79 1.79-1.79-1.79-1.79z"/></svg>
+                        <span class="sr-only">Toggle theme</span>
+                    </button>
+
+                    <button id="copyEmail" class="btn" type="button" title="Copy email">
+                        <svg class="icon icon-clipboard" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 2H8a2 2 0 00-2 2v1H4v17a2 2 0 002 2h12a2 2 0 002-2V5h-2V4a2 2 0 00-2-2zM9 4h6v1H9V4zM8 9h8v10H8V9z"/></svg>
+                        <svg class="icon icon-check icon--hidden" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.29 5.71a1 1 0 00-1.41 0L9 15.59l-3.88-3.88a1 1 0 00-1.41 1.41l4.59 4.59a1 1 0 001.41 0l10.59-10.59a1 1 0 000-1.41z"/></svg>
+                        <span class="sr-only">Copy email</span>
+                    </button>
+
+                    <button id="printBtn" class="btn" type="button" title="Print / Save as PDF">
+                        <svg class="icon icon-print" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 8H5a2 2 0 00-2 2v6h4v4h10v-4h4v-6a2 2 0 00-2-2zM17 19H7v-5h10v5zM17 3H7v4h10V3z"/></svg>
+                        <span class="sr-only">Print</span>
+                    </button>
+                </div>
             </div>
         </header>
 
         <main class="resume-main">
             <section class="profile">
                 <h2>Summary</h2>
-                <p>Concise, results-oriented summary — 2–3 lines about you, your strengths, and what you bring to a team. Mention years of experience, key domains, and standout tools or impacts.</p>
+                <p>Public health professional with experience in health policy analysis, advocacy, and system reform, including projects on Medicare Urgent Care Clinics and Indigenous health equity. Additionally trained in software engineering with hands-on experience in front-end and back-end development using HTML, CSS, JavaScript, and Flask. Skilled at leveraging data-driven insights and technical solutions to improve healthcare access and deliver impactful outcomes through strategic planning and innovation</p>
             </section>
 
             <section class="columns">
@@ -51,6 +74,9 @@
                         <p><strong>B.S. Public Health</strong>, Jaramogi Oginga Odinga University of Science and Technology — 2021-2024</p>
 
                         <p><strong>Software Engineering</strong>, Moringa School — 2025</p>
+
+                        <h2>Education</h2>
+                        <p><strong>Masters in Public Health</strong>, Western Sydney University since 2025- (current time)</p>
                     </section>
                 </div>
 
@@ -58,6 +84,7 @@
                     <section class="skills">
                         <h2>Skills</h2>
                         <ul class="skill-list">
+                            <li>Health policy analysis • Health System reforms and Advocacy • Strategic Planning and Risk analysis • Data analysis & Evidence Based Decision-making</li>
                             <li>HTML • CSS • JavaScript • React</li>
                             <li>TypeScript • Accessibility • Responsive Design</li>
                             <li>Design Systems • Figma • Testing</li>
@@ -72,7 +99,7 @@
 
                     <section class="extras">
                         <h2>Languages & Interests</h2>
-                        <p>English (native), Spanish (conversational)</p>
+                        <p>English (native), French (conversational)</p>
                         <p>Open-source, climbing, photography</p>
                     </section>
                 </aside>
@@ -83,5 +110,6 @@
             <p>References available upon request • Last updated: 2025</p>
         </footer>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
